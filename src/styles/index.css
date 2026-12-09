@@ -1,0 +1,231 @@
+@import "tailwindcss";
+
+@theme {
+  --color-ivory: #FFF5F7;
+  --color-pearl: #FFFFFF;
+  --color-blush: #FADCE5;
+  --color-dusty-rose: #E8A9BE;
+  --color-rose-gold: #B76E79;
+  --color-deep-rose: #633B48;
+  --color-champagne: #E5C9AA;
+  --color-evening-rose: #432633;
+
+  --font-serif: "Cormorant Garamond", Georgia, serif;
+  --font-sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-script: "Allura", cursive;
+  --font-myanmar: "Noto Serif Myanmar", "Noto Sans Myanmar", "Myanmar MN", "Myanmar Sangam MN", serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: #FFF5F7;
+    color: #633B48;
+    overflow-x: clip;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    margin: 0;
+    padding: 0;
+    background-color: #FFF5F7;
+    color: #633B48;
+    font-family: var(--font-sans);
+    overflow-x: clip;
+  }
+
+  /* Ensure proper Unicode rendering & zero letter-spacing on Burmese */
+  [lang="my"] {
+    font-family: var(--font-myanmar);
+    letter-spacing: 0 !important;
+    font-style: normal;
+  }
+}
+
+.font-serif-display {
+  font-family: var(--font-serif);
+}
+
+.font-sans-body {
+  font-family: var(--font-sans);
+}
+
+/* Use ONLY for English handwritten touches; never apply to Burmese */
+.font-script {
+  font-family: var(--font-script);
+}
+
+.font-myanmar {
+  font-family: var(--font-myanmar);
+  letter-spacing: 0 !important;
+  line-height: 1.95;
+  font-style: normal;
+}
+
+/* Luxury glass-ivory surfaces */
+.glass-ivory {
+  background: rgba(255, 255, 255, 0.72);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border: 1px solid rgba(183, 110, 121, 0.22);
+  box-shadow:
+    0 18px 45px -18px rgba(99, 59, 72, 0.14),
+    inset 0 1px 0 rgba(255, 255, 255, 0.85);
+}
+
+.glass-evening {
+  background: rgba(67, 38, 51, 0.56);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border: 1px solid rgba(229, 201, 170, 0.25);
+  box-shadow: 0 24px 60px -20px rgba(15, 6, 10, 0.55);
+}
+
+/* Subtle paper texture using fine radial/linear grain */
+.paper-texture {
+  background-color: #FFF9FA;
+  background-image:
+    radial-gradient(rgba(183, 110, 121, 0.045) 1px, transparent 0),
+    radial-gradient(rgba(229, 201, 170, 0.07) 1px, transparent 0),
+    linear-gradient(135deg, rgba(250, 220, 229, 0.24) 0%, rgba(255, 255, 255, 0.92) 52%, rgba(250, 220, 229, 0.18) 100%);
+  background-size: 26px 26px, 41px 41px, 100% 100%;
+  background-position: 0 0, 13px 17px, 0 0;
+}
+
+/* Subtle SVG fractal-noise film grain overlay */
+.film-grain {
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.06'/%3E%3C/svg%3E");
+  mix-blend-mode: overlay;
+  pointer-events: none;
+}
+
+/* Silk background ambiance */
+.silk-ivory {
+  background:
+    radial-gradient(ellipse 80% 55% at 15% 15%, rgba(250, 220, 229, 0.55), transparent 65%),
+    radial-gradient(ellipse 70% 55% at 88% 20%, rgba(229, 201, 170, 0.28), transparent 60%),
+    radial-gradient(ellipse 75% 60% at 50% 90%, rgba(232, 169, 190, 0.3), transparent 70%),
+    #FFF5F7;
+}
+
+/* Safe-area bottom padding utility */
+.pb-safe {
+  padding-bottom: max(1rem, env(safe-area-inset-bottom));
+}
+
+/* Custom keyframe animations */
+@keyframes kenBurnsSlow {
+  0% {
+    transform: scale(1) translate3d(0, 0, 0);
+  }
+  50% {
+    transform: scale(1.07) translate3d(-0.8%, -0.5%, 0);
+  }
+  100% {
+    transform: scale(1) translate3d(0, 0, 0);
+  }
+}
+
+@keyframes gentleFloat {
+  0%,
+  100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-7px);
+  }
+}
+
+@keyframes breathingGlow {
+  0%,
+  100% {
+    opacity: 0.55;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.9;
+    transform: scale(1.04);
+  }
+}
+
+@keyframes heartPulse {
+  0%,
+  100% {
+    transform: scale(1);
+  }
+  16% {
+    transform: scale(1.1);
+  }
+  32% {
+    transform: scale(1);
+  }
+  48% {
+    transform: scale(1.07);
+  }
+}
+
+@keyframes eqBar {
+  0%,
+  100% {
+    transform: scaleY(0.35);
+  }
+  50% {
+    transform: scaleY(1);
+  }
+}
+
+@keyframes twinkle {
+  0%,
+  100% {
+    opacity: 0.25;
+  }
+  50% {
+    opacity: 0.95;
+  }
+}
+
+.animate-ken-burns {
+  animation: kenBurnsSlow 24s ease-in-out infinite;
+}
+
+.animate-gentle-float {
+  animation: gentleFloat 5s ease-in-out infinite;
+}
+
+.animate-breathing-glow {
+  animation: breathingGlow 4.5s ease-in-out infinite;
+}
+
+.animate-heart-pulse {
+  animation: heartPulse 2.6s ease-in-out infinite;
+}
+
+/* Hide scrollbars cleanly for horizontal filmstrip */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Focus rings */
+:focus-visible {
+  outline: 2px solid #B76E79;
+  outline-offset: 3px;
+}
+
+/* Reduced motion support */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .animate-ken-burns,
+  .animate-gentle-float,
+  .animate-breathing-glow,
+  .animate-heart-pulse {
+    animation: none !important;
+  }
+}
