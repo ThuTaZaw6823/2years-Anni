@@ -5,6 +5,8 @@
  * dated milestone chapters once you confirm their exact context.
  */
 
+import { assetPath } from '../utils/assetPath';
+
 export interface TimelineChapter {
   id: string;
   chapterNumber: string;
@@ -38,10 +40,10 @@ export const TIMELINE_CHAPTERS: TimelineChapter[] = [
     chapterNumber: 'Chapter 02',
     title: 'Little Moments, Beautiful Memories',
     description: 'Our story continued, one precious moment at a time.',
-    image: './images/memories/01-lakeside.jpg',
+    image: assetPath('images/memories/01-lakeside.jpg'),
     imageAlt: 'Peaceful sunlit afternoon by the water',
     imagePosition: '50% 24%',
-    secondaryImage: './images/memories/06-playful-couple.jpg',
+    secondaryImage: assetPath('images/memories/06-playful-couple.jpg'),
     secondaryImageAlt: 'Laughing together in a playful moment',
     secondaryImagePosition: '50% 26%',
     badgeText: 'Everyday Magic',
@@ -59,10 +61,10 @@ export const TIMELINE_CHAPTERS: TimelineChapter[] = [
     chapterNumber: 'Chapter 04',
     title: 'Another Year of Us',
     description: 'More moments, more memories, more love.',
-    image: './images/memories/10-pink-roses.jpg',
+    image: assetPath('images/memories/10-pink-roses.jpg'),
     imageAlt: 'Holding a bouquet of red roses',
     imagePosition: '50% 20%',
-    secondaryImage: './images/memories/12-shy-mirror.jpg',
+    secondaryImage: assetPath('images/memories/12-shy-mirror.jpg'),
     secondaryImageAlt: 'Sweet candid mirror moment',
     secondaryImagePosition: '48% 24%',
     badgeText: 'Growing Together',

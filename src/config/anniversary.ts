@@ -4,6 +4,8 @@
  * without touching any component code.
  */
 
+import { assetPath } from '../utils/assetPath';
+
 export interface MilestoneStat {
   id: string;
   value: number;
@@ -144,7 +146,7 @@ export const ANNIVERSARY_CONFIG = {
 
   /** Background Music Player Settings */
   music: {
-    src: './music/our-song.mp3',
+    src: assetPath('music/our-song.mp3'),
     title: 'Our Song',
     defaultVolume: 0.45,
     letterDuckVolume: 0.16,
@@ -153,29 +155,29 @@ export const ANNIVERSARY_CONFIG = {
   /** Key Featured Photographs */
   photos: {
     hero: {
-      src: './images/hero/hero-couple.jpg',
-      fallbackSrc: './images/memories/15-couple-close.jpg',
+      src: assetPath('images/hero/hero-couple.jpg'),
+      fallbackSrc: assetPath('images/memories/15-couple-close.jpg'),
       alt: 'Both of us smiling warmly side by side',
       objectPosition: '50% 28%',
     } as FeaturedPhoto,
     letterAccent: {
-      src: './images/memories/03-roses-smile.jpg',
+      src: assetPath('images/memories/03-roses-smile.jpg'),
       alt: 'Warm smile holding a bouquet of red roses',
       objectPosition: '50% 38%',
     } as FeaturedPhoto,
     surprise: {
-      src: './images/surprise/secret-embrace.jpg',
-      fallbackSrc: './images/memories/04-couple-embrace.jpg',
+      src: assetPath('images/surprise/secret-embrace.jpg'),
+      fallbackSrc: assetPath('images/memories/04-couple-embrace.jpg'),
       alt: 'Holding each other in a tender embrace against a pink backdrop',
       objectPosition: '50% 35%',
     } as FeaturedPhoto,
     finale: {
-      src: './images/memories/13-couple-cafe-smile.jpg',
+      src: assetPath('images/memories/13-couple-cafe-smile.jpg'),
       alt: 'Smiling together at a cozy cafe table',
       objectPosition: '44% 26%',
     } as FeaturedPhoto,
     closing: {
-      src: './images/memories/05-holding-close.jpg',
+      src: assetPath('images/memories/05-holding-close.jpg'),
       alt: 'Arm in arm, holding close together',
       objectPosition: '50% 45%',
     } as FeaturedPhoto,

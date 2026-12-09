@@ -6,6 +6,8 @@
  * caption or `objectPosition` (CSS object-position) at any time.
  */
 
+import { assetPath } from '../utils/assetPath';
+
 export interface MemoryPhoto {
   id: string;
   src: string;
@@ -29,8 +31,8 @@ export interface MemoryPhoto {
 export const MEMORIES: MemoryPhoto[] = [
   {
     id: 'mem-15',
-    src: './images/memories/15-couple-close.jpg',
-    originalSrc: './images/originals/15-couple-close.jpg',
+    src: assetPath('images/memories/15-couple-close.jpg'),
+    originalSrc: assetPath('images/originals/15-couple-close.jpg'),
     alt: 'Close portrait of us smiling warmly together',
     caption: 'Right beside you is always my favorite place.',
     aspectRatio: 'landscape',
@@ -42,8 +44,8 @@ export const MEMORIES: MemoryPhoto[] = [
   },
   {
     id: 'mem-04',
-    src: './images/memories/04-couple-embrace.jpg',
-    originalSrc: './images/originals/04-couple-embrace.jpg',
+    src: assetPath('images/memories/04-couple-embrace.jpg'),
+    originalSrc: assetPath('images/originals/04-couple-embrace.jpg'),
     alt: 'A tender embrace framed against soft pink',
     caption: 'In your arms, everything else slows down.',
     aspectRatio: 'landscape',
@@ -57,8 +59,8 @@ export const MEMORIES: MemoryPhoto[] = [
   },
   {
     id: 'mem-11',
-    src: './images/memories/11-sunset-coast.jpg',
-    originalSrc: './images/originals/11-sunset-coast.jpg',
+    src: assetPath('images/memories/11-sunset-coast.jpg'),
+    originalSrc: assetPath('images/originals/11-sunset-coast.jpg'),
     alt: 'Seated by the water beneath a golden sunset sky',
     caption: 'Golden skies and peaceful horizons.',
     aspectRatio: 'portrait',
@@ -74,8 +76,8 @@ export const MEMORIES: MemoryPhoto[] = [
   },
   {
     id: 'mem-13',
-    src: './images/memories/13-couple-cafe-smile.jpg',
-    originalSrc: './images/originals/13-couple-cafe-smile.jpg',
+    src: assetPath('images/memories/13-couple-cafe-smile.jpg'),
+    originalSrc: assetPath('images/originals/13-couple-cafe-smile.jpg'),
     alt: 'Both of us smiling brightly together at a cozy table',
     caption: 'Warm smiles, quiet mornings, and us.',
     aspectRatio: 'landscape',
@@ -87,8 +89,8 @@ export const MEMORIES: MemoryPhoto[] = [
   },
   {
     id: 'mem-10',
-    src: './images/memories/10-pink-roses.jpg',
-    originalSrc: './images/originals/10-pink-roses.jpg',
+    src: assetPath('images/memories/10-pink-roses.jpg'),
+    originalSrc: assetPath('images/originals/10-pink-roses.jpg'),
     alt: 'Holding a bouquet of crimson roses in soft pastel pink',
     caption: 'Roses and gentle smiles worth keeping forever.',
     aspectRatio: 'portrait',
@@ -100,8 +102,8 @@ export const MEMORIES: MemoryPhoto[] = [
   },
   {
     id: 'mem-01',
-    src: './images/memories/01-lakeside.jpg',
-    originalSrc: './images/originals/01-lakeside.jpg',
+    src: assetPath('images/memories/01-lakeside.jpg'),
+    originalSrc: assetPath('images/originals/01-lakeside.jpg'),
     alt: 'Soft afternoon sunlight beside calm green water',
     caption: 'Sunlight, calm water, and a moment worth framing.',
     aspectRatio: 'portrait',
@@ -111,8 +113,8 @@ export const MEMORIES: MemoryPhoto[] = [
   },
   {
     id: 'mem-05',
-    src: './images/memories/05-holding-close.jpg',
-    originalSrc: './images/originals/05-holding-close.jpg',
+    src: assetPath('images/memories/05-holding-close.jpg'),
+    originalSrc: assetPath('images/originals/05-holding-close.jpg'),
     alt: 'Hand resting gently on a sleeve, walking close together',
     caption: 'Walking side by side through every season.',
     aspectRatio: 'landscape',
@@ -126,8 +128,8 @@ export const MEMORIES: MemoryPhoto[] = [
   },
   {
     id: 'mem-08',
-    src: './images/memories/08-couple-portrait.jpg',
-    originalSrc: './images/originals/08-couple-portrait.jpg',
+    src: assetPath('images/memories/08-couple-portrait.jpg'),
+    originalSrc: assetPath('images/originals/08-couple-portrait.jpg'),
     alt: 'Smiling close together with laptop in front',
     caption: 'Simple moments together mean everything.',
     aspectRatio: 'portrait',
@@ -136,8 +138,8 @@ export const MEMORIES: MemoryPhoto[] = [
   },
   {
     id: 'mem-02',
-    src: './images/memories/02-camera-candid.jpg',
-    originalSrc: './images/originals/02-camera-candid.jpg',
+    src: assetPath('images/memories/02-camera-candid.jpg'),
+    originalSrc: assetPath('images/originals/02-camera-candid.jpg'),
     alt: 'Candid view holding up a compact digital camera',
     caption: 'Capturing the little scenes through your eyes.',
     aspectRatio: 'portrait',
@@ -148,8 +150,8 @@ export const MEMORIES: MemoryPhoto[] = [
   },
   {
     id: 'mem-03',
-    src: './images/memories/03-roses-smile.jpg',
-    originalSrc: './images/originals/03-roses-smile.jpg',
+    src: assetPath('images/memories/03-roses-smile.jpg'),
+    originalSrc: assetPath('images/originals/03-roses-smile.jpg'),
     alt: 'Soft smile behind a bouquet of red roses',
     caption: 'Roses fade, yet this smile stays forever.',
     aspectRatio: 'square',
@@ -158,8 +160,8 @@ export const MEMORIES: MemoryPhoto[] = [
   },
   {
     id: 'mem-06',
-    src: './images/memories/06-playful-couple.jpg',
-    originalSrc: './images/originals/06-playful-couple.jpg',
+    src: assetPath('images/memories/06-playful-couple.jpg'),
+    originalSrc: assetPath('images/originals/06-playful-couple.jpg'),
     alt: 'Playful filtered selfie of the two of us laughing together',
     caption: 'The silly laughs only we understand.',
     aspectRatio: 'portrait',
@@ -171,8 +173,8 @@ export const MEMORIES: MemoryPhoto[] = [
   },
   {
     id: 'mem-07',
-    src: './images/memories/07-playful-solo.jpg',
-    originalSrc: './images/originals/07-playful-solo.jpg',
+    src: assetPath('images/memories/07-playful-solo.jpg'),
+    originalSrc: assetPath('images/originals/07-playful-solo.jpg'),
     alt: 'Playful cute filtered selfie with striped shirt',
     caption: 'Even your goofiest moments make my day brighter.',
     aspectRatio: 'portrait',
@@ -181,8 +183,8 @@ export const MEMORIES: MemoryPhoto[] = [
   },
   {
     id: 'mem-09',
-    src: './images/memories/09-cozy-portrait.jpg',
-    originalSrc: './images/originals/09-cozy-portrait.jpg',
+    src: assetPath('images/memories/09-cozy-portrait.jpg'),
+    originalSrc: assetPath('images/originals/09-cozy-portrait.jpg'),
     alt: 'Cozy indoor candid portrait',
     caption: 'Soft quiet afternoons.',
     aspectRatio: 'landscape',
@@ -191,8 +193,8 @@ export const MEMORIES: MemoryPhoto[] = [
   },
   {
     id: 'mem-12',
-    src: './images/memories/12-shy-mirror.jpg',
-    originalSrc: './images/originals/12-shy-mirror.jpg',
+    src: assetPath('images/memories/12-shy-mirror.jpg'),
+    originalSrc: assetPath('images/originals/12-shy-mirror.jpg'),
     alt: 'Sweet shy mirror selfie with braided hair',
     caption: 'A shy smile caught in passing.',
     aspectRatio: 'portrait',
@@ -202,8 +204,8 @@ export const MEMORIES: MemoryPhoto[] = [
   },
   {
     id: 'mem-14',
-    src: './images/memories/14-warm-mirror.jpg',
-    originalSrc: './images/originals/14-warm-mirror.jpg',
+    src: assetPath('images/memories/14-warm-mirror.jpg'),
+    originalSrc: assetPath('images/originals/14-warm-mirror.jpg'),
     alt: 'Warm mirror selfie portrait',
     caption: 'Every glance feels gentle and familiar.',
     aspectRatio: 'portrait',
